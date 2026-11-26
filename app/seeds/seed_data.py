@@ -172,33 +172,35 @@ def seed_data():
         employee_data = [
             {
                 "employee_id": "EMP001",
-                "first_name": "John",
-                "last_name": "Smith",
-                "email": "john.smith@aegisai.local",
-                "department": "IT",
-                "employment_type": EmploymentType.FULL_TIME,
-                "employment_status": EmploymentStatus.ACTIVE,
-            },
-            {
-                "employee_id": "EMP002",
-                "first_name": "Sarah",
-                "last_name": "Johnson",
-                "email": "sarah.johnson@aegisai.local",
+                "employee_number": "2765324",
+                "first_name": "Rahul",
+                "last_name": "Sharma",
+                "email": "rahul.sharma@aegisai.local",
                 "department": "Finance",
                 "employment_type": EmploymentType.FULL_TIME,
                 "employment_status": EmploymentStatus.ACTIVE,
             },
             {
+                "employee_id": "EMP002",
+                "employee_number": "1845721",
+                "first_name": "Priya",
+                "last_name": "Nair",
+                "email": "priya.nair@aegisai.local",
+                "department": "HR",
+                "employment_type": EmploymentType.FULL_TIME,
+                "employment_status": EmploymentStatus.ACTIVE,
+            },
+            {
                 "employee_id": "EMP003",
-                "first_name": "Mike",
-                "last_name": "Brown",
-                "email": "mike.brown@aegisai.local",
+                "employee_number": "3928645",
+                "first_name": "John",
+                "last_name": "Miller",
+                "email": "john.miller@aegisai.local",
                 "department": "Security",
                 "employment_type": EmploymentType.FULL_TIME,
                 "employment_status": EmploymentStatus.ACTIVE,
             },
         ]
-
         employees = {}
 
         for emp in employee_data:
@@ -213,6 +215,7 @@ def seed_data():
             if not employee:
                 employee = Employee(
                     employee_id=emp["employee_id"],
+                    employee_number=emp["employee_number"],
                     first_name=emp["first_name"],
                     last_name=emp["last_name"],
                     email=emp["email"],
@@ -226,8 +229,12 @@ def seed_data():
                 db.add(employee)
                 db.flush()
 
+            else:
+                employee.employee_number = emp["employee_number"]
+                employee.first_name = emp["first_name"]
+                employee.last_name = emp["last_name"]
+                employee.email = emp["email"]
             employees[emp["employee_id"]] = employee
-
         # =====================
         # Role Permissions
         # =====================

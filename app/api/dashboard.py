@@ -9,6 +9,8 @@ from app.models import (
     AccessRequest,
     AccessGrant,
     AccessReview,
+    SecurityIncident,
+    RiskProfile,
 )
 
 from app.models.enums import (
@@ -53,5 +55,20 @@ def dashboard(
                 AccessReview.status
                 == ReviewStatus.PENDING
             )
+            .count(),
+
+        "security_incidents":
+            db.query(SecurityIncident)
+            .count(),
+
+        "high_risk_users":
+            db.query(RiskProfile)
+            .filter(
+                RiskProfile.risk_level == "HIGH"
+            )
+            .count(),
+
+        "ai_assessments":
+            db.query(SecurityIncident)
             .count(),
     }

@@ -3,6 +3,8 @@ from sqlalchemy import ForeignKey
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy.dialects.postgresql import UUID
 from app.models.base import Base
+from app.models.employee import Employee  # Import Employee model
+from app.models.role import Role  # Import Role model
 
 class UserRole(Base):
     __tablename__ = "user_roles"

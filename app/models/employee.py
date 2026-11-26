@@ -49,3 +49,9 @@ class Employee(Base, AuditMixin):
         "AuditLog",
         back_populates="employee"
     )
+
+    employee_number: Mapped[str] = mapped_column(
+        String(20),
+        unique=True,
+        nullable=True,
+    )

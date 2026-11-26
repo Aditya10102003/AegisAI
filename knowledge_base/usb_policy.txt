@@ -1,0 +1,9 @@
+USB Device Policy
+
+Employees must not connect personal USB devices to bank workstations.
+
+Only organization-approved removable media may be used.
+
+Unauthorized USB usage may result in information security violations and access restrictions.
+
+Repeated violations increase employee risk ratings.

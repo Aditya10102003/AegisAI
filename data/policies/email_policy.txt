@@ -1,0 +1,52 @@
+EMAIL SECURITY AND ACCEPTABLE USE POLICY
+
+Version: 1.0
+Policy Owner: Information Security Department
+Classification: Internal
+
+1. PURPOSE
+To establish secure and compliant use of corporate email systems and protect customer, financial, and sensitive information.
+
+2. SCOPE
+Applies to all users of the bank's email systems.
+
+3. POLICY REQUIREMENTS
+
+3.1 Authorized Use
+- Corporate email shall be used primarily for business purposes.
+- Limited personal use may be permitted if it does not interfere with business operations.
+
+3.2 Data Protection
+- Confidential customer information must not be transmitted without approved encryption.
+- Sensitive information must be protected using approved secure email solutions.
+
+3.3 Email Retention
+- Business emails shall be retained according to records retention requirements.
+- Users must not delete records subject to legal hold requirements.
+
+3.4 Phishing Protection
+- Users must report suspected phishing emails immediately.
+- Clicking suspicious links or opening unknown attachments is prohibited.
+
+3.5 Attachments
+- Executable files are prohibited unless explicitly approved.
+- File attachments may be scanned and quarantined.
+
+3.6 External Communications
+- External communications containing confidential information require encryption.
+- Customer communications must comply with applicable regulations and privacy requirements.
+
+3.7 Monitoring
+- Email communications may be monitored for compliance, security, and legal purposes.
+
+4. PROHIBITED ACTIVITIES
+- Sending offensive, fraudulent, or unauthorized content.
+- Using personal email for bank business.
+- Forwarding customer information to unauthorized recipients.
+- Circumventing email security controls.
+
+5. VIOLATIONS
+Policy violations may result in disciplinary action and regulatory reporting if required.
+
+6. REVIEW
+This policy shall be reviewed annually.

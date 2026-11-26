@@ -4,6 +4,7 @@ from sqlalchemy.dialects.postgresql import UUID
 from app.models.base import Base
 from app.models.mixins import AuditMixin, OwnershipMixin
 from app.models.enums import SensitivityLevel, ResourceType, EnvironmentType
+from app.models.user import User
 import uuid
 
 class Resource(Base, AuditMixin, OwnershipMixin):

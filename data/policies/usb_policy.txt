@@ -1,0 +1,57 @@
+USB DEVICE USAGE POLICY
+
+Version: 1.0
+Policy Owner: Information Security Department
+Classification: Internal
+
+1. PURPOSE
+This policy establishes controls governing the use of USB and removable storage devices within the bank to prevent unauthorized data transfer, malware introduction, and data leakage.
+
+2. SCOPE
+This policy applies to:
+- All employees, contractors, consultants, and third parties.
+- All bank-owned and managed systems.
+- All removable storage devices including USB drives, external hard drives, memory cards, and smartphones used as storage devices.
+
+3. POLICY REQUIREMENTS
+
+3.1 General Restrictions
+- USB mass storage devices are disabled by default on all endpoints.
+- Only bank-approved encrypted USB devices may be used.
+- Personal USB devices are strictly prohibited.
+
+3.2 Authorization
+- Business justification is required for USB access.
+- Approval must be obtained from the employee's manager and Information Security.
+- USB permissions shall be reviewed quarterly.
+
+3.3 Encryption Requirements
+- All approved removable media must use AES-256 encryption.
+- Encryption keys must be managed according to the bank's key management standards.
+
+3.4 Data Transfer Controls
+- Customer data, payment card data, and confidential information shall not be copied to removable media unless explicitly authorized.
+- Data transfers must be logged and monitored.
+
+3.5 Malware Protection
+- All removable media must be automatically scanned before access.
+- Auto-run and auto-execute features must be disabled.
+
+3.6 Monitoring
+- USB usage activities shall be centrally logged.
+- Security Operations shall review anomalous USB activities.
+
+4. PROHIBITED ACTIVITIES
+- Use of personal removable media.
+- Copying customer or financial data without authorization.
+- Circumvention of USB restrictions.
+- Use of unknown or untrusted USB devices.
+
+5. EXCEPTIONS
+Exceptions require documented approval from Information Security and Risk Management.
+
+6. VIOLATIONS
+Violations may result in disciplinary action up to and including termination and legal action.
+
+7. REVIEW
+This policy shall be reviewed annually.

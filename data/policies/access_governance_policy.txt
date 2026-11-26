@@ -1,0 +1,71 @@
+ACCESS GOVERNANCE POLICY
+
+Version: 1.0
+Policy Owner: Identity and Access Management (IAM)
+Classification: Internal
+
+1. PURPOSE
+To establish controls for managing user access to bank systems, applications, and data in accordance with regulatory and security requirements.
+
+2. SCOPE
+Applies to all employees, contractors, consultants, vendors, systems, applications, and infrastructure.
+
+3. GOVERNING PRINCIPLES
+- Least Privilege
+- Need-to-Know
+- Segregation of Duties (SoD)
+- Zero Trust Security
+- Continuous Verification
+
+4. ACCESS MANAGEMENT REQUIREMENTS
+
+4.1 User Provisioning
+- All access requests must be submitted through approved workflows.
+- Manager approval is mandatory.
+- Application owner approval is required for sensitive systems.
+
+4.2 Authentication
+- Multi-factor authentication is required for all privileged and remote access.
+- Passwords must comply with corporate password standards.
+
+4.3 Role-Based Access Control
+- Access shall be granted based on approved roles.
+- Direct user entitlements should be minimized.
+
+4.4 Privileged Access
+- Administrative access shall be separately controlled.
+- Privileged sessions shall be monitored and logged.
+- Privileged accounts must not be used for routine activities.
+
+4.5 Access Reviews
+- User access reviews shall occur quarterly.
+- Privileged access reviews shall occur monthly.
+- Application owners are responsible for certification activities.
+
+4.6 Joiner-Mover-Leaver Process
+- New hires receive approved role-based access.
+- Access changes following role changes must be completed promptly.
+- Access for terminated personnel must be revoked immediately upon termination.
+
+4.7 Segregation of Duties
+- Conflicting access combinations must be identified and mitigated.
+- SoD violations require formal risk acceptance and approval.
+
+5. MONITORING AND AUDIT
+- Access events shall be logged and retained.
+- IAM controls shall be audited periodically.
+- Unauthorized access attempts shall be investigated.
+
+6. COMPLIANCE
+This policy supports compliance with:
+- PCI DSS
+- ISO 27001
+- NIST Cybersecurity Framework
+- GLBA (where applicable)
+- Local banking regulations
+
+7. VIOLATIONS
+Violations may result in disciplinary action, access removal, and regulatory notification where required.
+
+8. REVIEW
+This policy shall be reviewed annually or upon significant regulatory change.

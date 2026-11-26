@@ -1,0 +1,53 @@
+GOOGLE DRIVE AND CLOUD STORAGE POLICY
+
+Version: 1.0
+Policy Owner: Information Security Department
+Classification: Internal
+
+1. PURPOSE
+To govern the use of Google Drive and cloud storage services while protecting banking data and ensuring regulatory compliance.
+
+2. SCOPE
+Applies to all bank personnel and systems utilizing cloud storage services.
+
+3. POLICY REQUIREMENTS
+
+3.1 Approved Services
+- Only bank-approved cloud storage platforms may be used.
+- Personal Google Drive accounts are prohibited for business data.
+
+3.2 Data Classification
+- Public information may be stored in approved cloud repositories.
+- Confidential, customer, payment, and regulated data require explicit approval before cloud storage.
+
+3.3 Access Controls
+- Access must be granted using least privilege principles.
+- Shared links must be restricted to approved recipients.
+- Anonymous sharing is prohibited.
+
+3.4 Authentication
+- Multi-factor authentication is mandatory.
+- Access must be integrated with enterprise identity management systems.
+
+3.5 Data Loss Prevention
+- DLP controls shall monitor uploads, downloads, and sharing activities.
+- Sensitive data sharing shall be blocked or quarantined where applicable.
+
+3.6 Third-Party Sharing
+- Sharing with external parties requires documented business approval.
+- Vendor access must be reviewed regularly.
+
+3.7 Logging and Monitoring
+- Cloud activity logs shall be retained and reviewed.
+- Security monitoring shall identify unauthorized access attempts.
+
+4. PROHIBITED ACTIVITIES
+- Uploading customer data without authorization.
+- Public sharing of bank-owned documents.
+- Use of personal cloud storage services for corporate information.
+
+5. EXCEPTIONS
+Exceptions require approval from Information Security and Data Governance.
+
+6. REVIEW
+This policy shall be reviewed annually.

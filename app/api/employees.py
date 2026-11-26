@@ -16,9 +16,12 @@ def get_employees(db: Session = Depends(get_db)):
     employees = db.query(Employee).all()
     return [
         {
+                
             "employee_id": employee.employee_id,
-            "first_name": employee.first_name,
-            "last_name": employee.last_name,
+            "employee_number": employee.employee_number,
+            "full_name": f"{employee.first_name} {employee.last_name}",
+            "department": employee.department.name,
+            "role": "Employee",
             "email": employee.email,
         }
         for employee in employees

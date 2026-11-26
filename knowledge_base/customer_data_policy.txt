@@ -1,0 +1,7 @@
+Customer Data Protection Policy
+
+Customer information must be handled according to confidentiality requirements.
+
+Aadhaar, PAN, financial statements, account details, and supporting documentation are classified as sensitive customer information.
+
+Access to such information should be granted only when business justification exists.

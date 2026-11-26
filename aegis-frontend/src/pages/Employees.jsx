@@ -9,12 +9,15 @@ export default function Employees() {
       .get("http://127.0.0.1:8000/api/employees")
       .then((response) => {
         setEmployees(response.data);
+      })
+      .catch((error) => {
+        console.error(error);
       });
   }, []);
 
   return (
     <div>
-      <h1>Employees</h1>
+      <h1>👥 Employees</h1>
 
       <table
         style={{
@@ -25,9 +28,9 @@ export default function Employees() {
       >
         <thead>
           <tr>
-            <th>ID</th>
-            <th>First Name</th>
-            <th>Last Name</th>
+            <th>Employee</th>
+            <th>Department</th>
+            <th>Role</th>
             <th>Email</th>
           </tr>
         </thead>
@@ -35,9 +38,35 @@ export default function Employees() {
         <tbody>
           {employees.map((employee) => (
             <tr key={employee.employee_id}>
-              <td>{employee.employee_id}</td>
-              <td>{employee.first_name}</td>
-              <td>{employee.last_name}</td>
+              <td>
+                <strong>{employee.full_name}</strong>
+                <br />
+                <span
+                  style={{
+                    color: "#64748b",
+                    fontSize: "14px",
+                  }}
+                >
+                  ({employee.employee_number})
+                </span>
+              </td>
+
+              <td>{employee.department}</td>
+
+              <td>
+                <span
+                  style={{
+                    padding: "6px 12px",
+                    borderRadius: "999px",
+                    backgroundColor: "#dbeafe",
+                    color: "#1d4ed8",
+                    fontSize: "14px",
+                  }}
+                >
+                  {employee.role}
+                </span>
+              </td>
+
               <td>{employee.email}</td>
             </tr>
           ))}

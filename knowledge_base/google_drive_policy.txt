@@ -1,0 +1,7 @@
+External File Sharing Policy
+
+Customer documents must not be uploaded to personal cloud storage services.
+
+Sharing customer information through external drive links requires authorization and approved controls.
+
+Incorrect sharing permissions may expose customer information.

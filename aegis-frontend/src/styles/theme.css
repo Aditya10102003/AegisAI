@@ -1,0 +1,96 @@
+:root {
+    --primary: #0f4c81;
+    --primary-dark: #082f49;
+  
+    --success: #16a34a;
+    --warning: #f59e0b;
+    --danger: #dc2626;
+  
+    --background: #f8fafc;
+    --card: #ffffff;
+  
+    --text: #1e293b;
+    --border: #e2e8f0;
+  
+    --shadow:
+      0px 4px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: var(--background);
+    color: var(--text);
+    font-family:
+      Inter,
+      Segoe UI,
+      sans-serif;
+  }
+  
+  h1 {
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  
+  th {
+    background: var(--primary);
+    color: white;
+    padding: 14px;
+    text-align: left;
+  }
+  
+  td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  
+  tr:hover {
+    background: #f8fafc;
+  }
+  
+  .card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+  
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.08);
+  }
+  .badge-success {
+    background: #dcfce7;
+    color: var(--success);
+  }
+  
+  .badge-warning {
+    background: #fef3c7;
+    color: #92400e;
+  }
+  
+  .badge-danger {
+    background: #fee2e2;
+    color: var(--danger);
+  }
+  
+  .badge {
+    padding: 6px 12px;
+    border-radius: 9999px;
+    font-weight: bold;
+  }
